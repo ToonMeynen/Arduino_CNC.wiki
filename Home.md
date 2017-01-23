@@ -1,6 +1,6 @@
 # Arduino CNC 
 ## Introduction
-A geeky story, about CNC router that actually will never be. I'm building an automatic shot filler machine. It is going to fill a matrix of shots because i'm an engineer. And automation is dope.  
+A geeky story, about CNC router that actually will never be. I'm building an automatic shot filler machine. It is going to fill a matrix of shots because i'm an engineer. #automateeveryting  
 ## Schema
 ![Wiring schema](https://github.com/ToonMeynen/Arduino_CNC/blob/master/schema/drv8825_arduino_1.2_bb.png)
 
