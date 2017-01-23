@@ -10,7 +10,7 @@ A geeky story, about CNC router that actually will never be. I'm building an aut
 ###Bridge
 ![Bridge side](https://github.com/ToonMeynen/Arduino_CNC/blob/master/images/Arduino_CNC4.jpg)
 ###Y and Z bearings.
-![Y and Z bearing](https://github.com/ToonMeynen/Arduino_CNC/blob/master/images/Arduino_CNC2.jpg)
+![Y and Z bearing](https://github.com/ToonMeynen/Arduino_CNC/blob/master/images/Arduino_CNC1.jpg)
 ###Z lead screw.
-![Yet to be installed Z motor](https://github.com/ToonMeynen/Arduino_CNC/blob/master/images/Arduino_CNC1.jpg)
+![Yet to be installed Z motor](https://github.com/ToonMeynen/Arduino_CNC/blob/master/images/Arduino_CNC8.jpg)
 
